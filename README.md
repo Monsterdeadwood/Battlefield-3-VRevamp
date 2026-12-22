@@ -1,4 +1,8 @@
 > [!IMPORTANT]
+> **[Download the campaign OpenXR build](https://github.com/Monsterdeadwood/Battlefield-3-VRevamp/releases/download/bf3-vr-campaign-and-vu-r17/BF3VR_CAMPAIGN_OPENXR_UPDATE_20261207.zip)** · **[Download the VU PvP R17 build](https://github.com/Monsterdeadwood/Battlefield-3-VRevamp/releases/download/bf3-vr-campaign-and-vu-r17/BF3VR_VU_PvP_Steam_R17_Auto_ADS_Preview.zip)** · [Release notes](https://github.com/Monsterdeadwood/Battlefield-3-VRevamp/releases/tag/bf3-vr-campaign-and-vu-r17)
+>
+> The campaign uses Battlefield 3 1.6.0.0. PvP R17 targets Steam Premium build 27127625 with Venice Unleashed 21097.
+>
 > **DOWNLOAD & DISCUSSION**
 >
 > **[Join the Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Open the Battlefield 3 thread](https://discord.com/channels/747967102895390741/1565014042005737623)**
