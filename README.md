@@ -1,15 +1,15 @@
 > [!IMPORTANT]
-> **[Download the campaign OpenXR build](https://github.com/Monsterdeadwood/Battlefield-3-VRevamp/releases/download/bf3-vr-campaign-and-vu-r17/BF3VR_CAMPAIGN_OPENXR_UPDATE_20261207.zip)** · [Campaign release notes](https://github.com/Monsterdeadwood/Battlefield-3-VRevamp/releases/tag/bf3-vr-campaign-and-vu-r17)
+> **[Campaign OpenXR ZIP](https://github.com/Monsterdeadwood/Battlefield-3-VRevamp/releases/download/bf3-vr-campaign-and-vu-r21/BF3VR_CAMPAIGN_OPENXR_UPDATE_20261207.zip)** · **[PvP R21 Windows launcher](https://github.com/Monsterdeadwood/Battlefield-3-VRevamp/releases/download/bf3-vr-campaign-and-vu-r21/BF3VR_Launcher_R21.exe)** · [Release notes](https://github.com/Monsterdeadwood/Battlefield-3-VRevamp/releases/tag/bf3-vr-campaign-and-vu-r21)
 >
-> The single-player campaign uses Battlefield 3 1.6.0.0.
+> The campaign uses Battlefield 3 for PC, version 1.6.0.0. [Campaign setup and notes](https://github.com/Monsterdeadwood/BF3VR)
 >
-> **Looking for multiplayer?** [Battlefield 3 PvP VR has its own page](https://github.com/Monsterdeadwood/BF3VR-PvP) with the [R21 launcher](https://github.com/Monsterdeadwood/BF3VR-PvP/releases/tag/r21), setup guide and Venice Unleashed playtest notes. The [older R17 archive](https://github.com/Monsterdeadwood/Battlefield-3-VRevamp/releases/download/bf3-vr-campaign-and-vu-r17/BF3VR_VU_PvP_Steam_R17_Auto_ADS_Preview.zip) remains available.
+> **Multiplayer** requires Steam Premium and Venice Unleashed. [R21 setup and known issue](https://github.com/Monsterdeadwood/BF3VR-PvP/releases/tag/r21) · [Multiplayer project](https://github.com/Monsterdeadwood/BF3VR-PvP)
 >
 > **DOWNLOAD & DISCUSSION**
 >
 > **[Join the Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Open the Battlefield 3 thread](https://discord.com/channels/747967102895390741/1565014042005737623)**
 >
-> Get the mod and share feedback in the game’s Flat2VR thread.
+> Share feedback in the game’s Flat2VR thread.
 
 ![Battlefield 3: VRevamp](vr-banner.png)
 
@@ -40,7 +40,7 @@ Fog, wind, rain, cloud cover and dust vary across runs. Lighting can change as d
 ## Installation
 
 1. Install the original **Battlefield 3** on PC and make sure you can start the campaign.
-2. **Put the mod archive next to `bf3.exe`.** Extract the whole archive there and keep the mod folder intact.
+2. Close the game and extract the complete campaign ZIP to a writable folder.
 3. Connect your PC VR headset, run **`RUN.bat`** from the extracted mod folder, and select **Campaign → Continue**.
 
 <a name="screenshots"></a>
