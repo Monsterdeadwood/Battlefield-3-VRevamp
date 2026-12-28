@@ -1,7 +1,9 @@
 > [!IMPORTANT]
-> **[Download the campaign OpenXR build](https://github.com/Monsterdeadwood/Battlefield-3-VRevamp/releases/download/bf3-vr-campaign-and-vu-r17/BF3VR_CAMPAIGN_OPENXR_UPDATE_20261207.zip)** · **[Download the VU PvP R17 build](https://github.com/Monsterdeadwood/Battlefield-3-VRevamp/releases/download/bf3-vr-campaign-and-vu-r17/BF3VR_VU_PvP_Steam_R17_Auto_ADS_Preview.zip)** · [Release notes](https://github.com/Monsterdeadwood/Battlefield-3-VRevamp/releases/tag/bf3-vr-campaign-and-vu-r17)
+> **[Download the campaign OpenXR build](https://github.com/Monsterdeadwood/Battlefield-3-VRevamp/releases/download/bf3-vr-campaign-and-vu-r17/BF3VR_CAMPAIGN_OPENXR_UPDATE_20261207.zip)** · [Campaign release notes](https://github.com/Monsterdeadwood/Battlefield-3-VRevamp/releases/tag/bf3-vr-campaign-and-vu-r17)
 >
-> The campaign uses Battlefield 3 1.6.0.0. PvP R17 targets Steam Premium build 27127625 with Venice Unleashed 21097.
+> The single-player campaign uses Battlefield 3 1.6.0.0.
+>
+> **Looking for multiplayer?** [Battlefield 3 PvP VR has its own page](https://github.com/Monsterdeadwood/BF3VR-PvP) with the [R21 launcher](https://github.com/Monsterdeadwood/BF3VR-PvP/releases/tag/r21), setup guide and Venice Unleashed playtest notes. The [older R17 archive](https://github.com/Monsterdeadwood/Battlefield-3-VRevamp/releases/download/bf3-vr-campaign-and-vu-r17/BF3VR_VU_PvP_Steam_R17_Auto_ADS_Preview.zip) remains available.
 >
 > **DOWNLOAD & DISCUSSION**
 >
@@ -61,6 +63,7 @@ More PCVR projects by MonsterDeadWood.
 | [Alone in the Dark (2008) VR](https://github.com/Monsterdeadwood/AloneInTheDark2008VR) | Tracked flashlight, item handling and stereo rendering. |
 | [American McGee’s Alice OpenXR](https://github.com/Monsterdeadwood/American-McGees-Alice-OpenXR) | Wonderland in stereo and a stained-glass launcher for campaign presets. |
 | [Assassin’s Creed 1 VR](https://discord.com/channels/747967102895390741/1561892823492595742) | Altaïr’s movement, first-person views and cinematic experiments. |
+| [Battlefield 3 PvP VR](https://github.com/Monsterdeadwood/BF3VR-PvP) | Host a Venice Unleashed match or join friends with the OpenXR launcher. |
 | [Burnout Paradise Remastered VR](https://github.com/Monsterdeadwood/BUrnOutPvr) | Stereo driving, VR camera and controller input for steering and boost. |
 | [CS:GO Legacy VR](https://github.com/Monsterdeadwood/CSGOVR) | Windows launcher, bot matches, LAN play and tracked weapon handling. |
 | Counter-Strike: Source VR | Early research into stereo rendering and head tracking. Private project. |
